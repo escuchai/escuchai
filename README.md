@@ -6,25 +6,47 @@
 
 ## Lista de Episodios
 
-- [Episodio #13 - Aprendizaje No Supervisado](#episodio-13---aprendizaje-no-supervisado)
-- [Episodio #12 - Ética en Inteligencia Artificial](#episodio-12---ética-en-inteligencia-artificial)
-- [Episodio #11 - Especial sobre Inteligencia Artificial en el Cine](#episodio-11---especial-sobre-inteligencia-artificial-en-el-cine)
-- [Episodio #10 - Conversación con Ricardo Baeza-Yates](#episodio-10---conversación-con-ricardo-baeza-yates)
-- [Episodio #09 - Biomedical Data Science con Catalina Vallejos](#episodio-09---biomedical-data-science-con-catalina-vallejos)
-- [Episodio #08 - Aprendizaje Supervisado y Usos nocivos de IA](#episodio-08---aprendizaje-supervisado-y-usos-nocivos-de-ia)
-- [Episodio #07 - IA Explicable y actualidad en Big Data](#episodio-07---ia-explicable-y-actualidad-en-big-data)
-- [Episodio #06 - Robótica y la robot Sophia](#episodio-06---robótica-y-la-robot-sophia)
-- [Episodio #05 - Deep Learning y Alan Turing](#episodio-05---deep-learning-y-alan-turing)
-- [Episodio #04 - Ciencia de datos y Data for Good](#episodio-04---ciencia-de-datos-y-data-for-good)
-- [Episodio #03 - Redes Neuronales](#episodio-03---redes-neuronales)
-- [Episodio #02 - Tipos de Aprendizaje](#episodio-02---tipos-de-aprendizaje)
-- [Episodio #01 - Qué es Inteligencia Artificial?](#episodio-01---qué-es-inteligencia-artificial)
+- [EscuchAI - Podcast sobre Inteligencia Artificial](#escuchai---podcast-sobre-inteligencia-artificial)
+  - [Lista de Episodios](#lista-de-episodios)
+  - [Agradecimientos](#agradecimientos)
+  - [Episodio T03E01 - Descompilación y recompilación con IA](#episodio-t03e01---descompilación-y-recompilación-con-ia)
+  - [Episodio #13 - Aprendizaje No Supervisado](#episodio-13---aprendizaje-no-supervisado)
+    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio)
+  - [Episodio #12 - Ética en Inteligencia Artificial](#episodio-12---ética-en-inteligencia-artificial)
+    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio-1)
+  - [Episodio #11 - Especial sobre Inteligencia Artificial en el Cine](#episodio-11---especial-sobre-inteligencia-artificial-en-el-cine)
+  - [Episodio #10 - Conversación con Ricardo Baeza-Yates](#episodio-10---conversación-con-ricardo-baeza-yates)
+    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio-2)
+  - [Episodio #09 - Biomedical Data Science con Catalina Vallejos](#episodio-09---biomedical-data-science-con-catalina-vallejos)
+    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio-3)
+  - [Episodio #08 - Aprendizaje Supervisado y Usos nocivos de IA](#episodio-08---aprendizaje-supervisado-y-usos-nocivos-de-ia)
+    - [Recomendaciones](#recomendaciones)
+  - [Episodio #07 - IA Explicable y actualidad en Big Data](#episodio-07---ia-explicable-y-actualidad-en-big-data)
+    - [Recomendaciones](#recomendaciones-1)
+  - [Episodio #06 - Robótica y la robot Sophia](#episodio-06---robótica-y-la-robot-sophia)
+    - [Recomendaciones](#recomendaciones-2)
+  - [Episodio #05 - Deep Learning y Alan Turing](#episodio-05---deep-learning-y-alan-turing)
+    - [Recomendaciones](#recomendaciones-3)
+  - [Episodio #04 - Ciencia de datos y Data for Good](#episodio-04---ciencia-de-datos-y-data-for-good)
+    - [Recomendaciones](#recomendaciones-4)
+  - [Episodio #03 - Redes Neuronales](#episodio-03---redes-neuronales)
+    - [Recomendaciones](#recomendaciones-5)
+  - [Episodio #02 - Tipos de Aprendizaje](#episodio-02---tipos-de-aprendizaje)
+    - [Recomendaciones](#recomendaciones-6)
+  - [Episodio #01 - Qué es Inteligencia Artificial?](#episodio-01---qué-es-inteligencia-artificial)
+    - [Recomendaciones](#recomendaciones-7)
 
 ## Agradecimientos
 
 Agradecemos a la [Escuela de Computer Science de la Universidad de St Andrews](https://www.cs.st-andrews.ac.uk/#), Escocia, por su apoyo para EscuchAI.
 
 ![](https://blogs.cs.st-andrews.ac.uk/csblog/files/2017/05/logo_uni_cs_mintext_long.png){:height="100px"}
+
+## Episodio T03E01 - Descompilación y recompilación con IA
+
+En este episodio, Simón y Diego conversan sobre técnicas de descompilación y recompilación con inteligencia artificial, así como sobre la disrupción observada en las industrias de los videojuegos y del software.
+
+<iframe src="https://player.rss.com/esuchai/3353948?theme=light&v=3" width="100%" height="202px" title="Descompilación y recompilación con IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3353948/">Descompilación y recompilación con IA | RSS.com</a></iframe>
 
 ## Episodio #13 - Aprendizaje No Supervisado
 
