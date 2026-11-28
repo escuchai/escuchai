@@ -1,14 +1,14 @@
 # EscuchAI - Podcast sobre Inteligencia Artificial
 
+<iframe src="https://player.rss.com/esuchai?theme=light&v=3" width="100%" height="393px" title="EsuchAI" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai">EsuchAI | RSS.com</a></iframe>
+
 [![](files/spotify-podcast-badge-blk-grn-660x160.svg)](https://open.spotify.com/show/3TL2aujg5UsRD69tnTbtbj)
 <br>
 <a href="https://podcasts.apple.com/us/podcast/escuchai/id1542080256?itsct=podcast_box&amp;itscg=30200" style="display: inline-block; overflow: hidden; border-radius: 13px; width: 250px; height: 83px;"><img src="https://tools.applemediaservices.com/api/badges/listen-on-apple-podcasts/badge/en-US?size=250x83&amp;releaseDate=1606325880&h=de57a589758f7e686a368927876873f4" alt="Listen on Apple Podcasts" style="border-radius: 13px; width: 250px; height: 83px;"></a>
 
-## Lista de Episodios
+## Lista de Episodios <!-- omit in toc -->
 
 - [EscuchAI - Podcast sobre Inteligencia Artificial](#escuchai---podcast-sobre-inteligencia-artificial)
-  - [Lista de Episodios](#lista-de-episodios)
-  - [Agradecimientos](#agradecimientos)
   - [Episodio T03E01 - Descompilación y recompilación con IA](#episodio-t03e01---descompilación-y-recompilación-con-ia)
   - [Episodio #13 - Aprendizaje No Supervisado](#episodio-13---aprendizaje-no-supervisado)
     - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio)
@@ -36,7 +36,7 @@
   - [Episodio #01 - Qué es Inteligencia Artificial?](#episodio-01---qué-es-inteligencia-artificial)
     - [Recomendaciones](#recomendaciones-7)
 
-## Agradecimientos
+## Agradecimientos <!-- omit in toc -->
 
 Agradecemos a la [Escuela de Computer Science de la Universidad de St Andrews](https://www.cs.st-andrews.ac.uk/#), Escocia, por su apoyo para EscuchAI.
 
