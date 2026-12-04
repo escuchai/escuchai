@@ -37,7 +37,7 @@ En este episodio, Simón y Diego recorren la historia de las grandes empresas te
 <iframe src="https://player.rss.com/esuchai/3376085?theme=light&v=3" width="100%" height="202px" title="El origen de las empresas de IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3376085/">El origen de las empresas de IA | RSS.com</a></iframe>
 
 **Recomendaciones**:
-- Documental [AlphaGo - The Movie | Full award-winning documentary](https://www.youtube.com/watch?v=WXuK6gekU1Y)
+- Documental [AlphaGo - The Movie. Full award-winning documentary](https://www.youtube.com/watch?v=WXuK6gekU1Y)
 - Documental "The AI Doc", [trailer](https://www.youtube.com/watch?v=xkPbV3IRe4Y)
 - Libro ["El imperio de la IA: Sam Altman y su carrera por dominar al mundo"](https://www.goodreads.com/book/show/242529991) por Karen Hao
 
