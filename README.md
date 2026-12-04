@@ -1,4 +1,4 @@
-# EscuchAI - Podcast sobre Inteligencia Artificial
+# EscuchAI - Podcast sobre Inteligencia Artificial <!-- omit in toc -->
 
 <iframe src="https://player.rss.com/esuchai?theme=light&v=3" width="100%" height="393px" title="EsuchAI" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai">EsuchAI | RSS.com</a></iframe>
 
@@ -8,33 +8,21 @@
 
 ## Lista de Episodios <!-- omit in toc -->
 
-- [EscuchAI - Podcast sobre Inteligencia Artificial](#escuchai---podcast-sobre-inteligencia-artificial)
-  - [Episodio T03E01 - Descompilación y recompilación con IA](#episodio-t03e01---descompilación-y-recompilación-con-ia)
-  - [Episodio #13 - Aprendizaje No Supervisado](#episodio-13---aprendizaje-no-supervisado)
-    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio)
-  - [Episodio #12 - Ética en Inteligencia Artificial](#episodio-12---ética-en-inteligencia-artificial)
-    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio-1)
-  - [Episodio #11 - Especial sobre Inteligencia Artificial en el Cine](#episodio-11---especial-sobre-inteligencia-artificial-en-el-cine)
-  - [Episodio #10 - Conversación con Ricardo Baeza-Yates](#episodio-10---conversación-con-ricardo-baeza-yates)
-    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio-2)
-  - [Episodio #09 - Biomedical Data Science con Catalina Vallejos](#episodio-09---biomedical-data-science-con-catalina-vallejos)
-    - [Recomendaciones y recursos mencionados en el episodio](#recomendaciones-y-recursos-mencionados-en-el-episodio-3)
-  - [Episodio #08 - Aprendizaje Supervisado y Usos nocivos de IA](#episodio-08---aprendizaje-supervisado-y-usos-nocivos-de-ia)
-    - [Recomendaciones](#recomendaciones)
-  - [Episodio #07 - IA Explicable y actualidad en Big Data](#episodio-07---ia-explicable-y-actualidad-en-big-data)
-    - [Recomendaciones](#recomendaciones-1)
-  - [Episodio #06 - Robótica y la robot Sophia](#episodio-06---robótica-y-la-robot-sophia)
-    - [Recomendaciones](#recomendaciones-2)
-  - [Episodio #05 - Deep Learning y Alan Turing](#episodio-05---deep-learning-y-alan-turing)
-    - [Recomendaciones](#recomendaciones-3)
-  - [Episodio #04 - Ciencia de datos y Data for Good](#episodio-04---ciencia-de-datos-y-data-for-good)
-    - [Recomendaciones](#recomendaciones-4)
-  - [Episodio #03 - Redes Neuronales](#episodio-03---redes-neuronales)
-    - [Recomendaciones](#recomendaciones-5)
-  - [Episodio #02 - Tipos de Aprendizaje](#episodio-02---tipos-de-aprendizaje)
-    - [Recomendaciones](#recomendaciones-6)
-  - [Episodio #01 - Qué es Inteligencia Artificial?](#episodio-01---qué-es-inteligencia-artificial)
-    - [Recomendaciones](#recomendaciones-7)
+- [Episodio T03E02 - El origen de las empresas de IA](#episodio-t03e02---el-origen-de-las-empresas-de-ia)
+- [Episodio T03E01 - Descompilación y recompilación con IA](#episodio-t03e01---descompilación-y-recompilación-con-ia)
+- [Episodio #13 - Aprendizaje No Supervisado](#episodio-13---aprendizaje-no-supervisado)
+- [Episodio #12 - Ética en Inteligencia Artificial](#episodio-12---ética-en-inteligencia-artificial)
+- [Episodio #11 - Especial sobre Inteligencia Artificial en el Cine](#episodio-11---especial-sobre-inteligencia-artificial-en-el-cine)
+- [Episodio #10 - Conversación con Ricardo Baeza-Yates](#episodio-10---conversación-con-ricardo-baeza-yates)
+- [Episodio #09 - Biomedical Data Science con Catalina Vallejos](#episodio-09---biomedical-data-science-con-catalina-vallejos)
+- [Episodio #08 - Aprendizaje Supervisado y Usos nocivos de IA](#episodio-08---aprendizaje-supervisado-y-usos-nocivos-de-ia)
+- [Episodio #07 - IA Explicable y actualidad en Big Data](#episodio-07---ia-explicable-y-actualidad-en-big-data)
+- [Episodio #06 - Robótica y la robot Sophia](#episodio-06---robótica-y-la-robot-sophia)
+- [Episodio #05 - Deep Learning y Alan Turing](#episodio-05---deep-learning-y-alan-turing)
+- [Episodio #04 - Ciencia de datos y Data for Good](#episodio-04---ciencia-de-datos-y-data-for-good)
+- [Episodio #03 - Redes Neuronales](#episodio-03---redes-neuronales)
+- [Episodio #02 - Tipos de Aprendizaje](#episodio-02---tipos-de-aprendizaje)
+- [Episodio #01 - Qué es Inteligencia Artificial?](#episodio-01---qué-es-inteligencia-artificial)
 
 ## Agradecimientos <!-- omit in toc -->
 
@@ -42,11 +30,27 @@ Agradecemos a la [Escuela de Computer Science de la Universidad de St Andrews](h
 
 ![](https://blogs.cs.st-andrews.ac.uk/csblog/files/2017/05/logo_uni_cs_mintext_long.png){:height="100px"}
 
+## Episodio T03E02 - El origen de las empresas de IA
+
+En este episodio, Simón y Diego recorren la historia de las grandes empresas tecnológicas que han desarrollado modelos de inteligencia artificial desde 2013 hasta la fecha.
+
+<iframe src="https://player.rss.com/esuchai/3376085?theme=light&v=3" width="100%" height="202px" title="El origen de las empresas de IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3376085/">El origen de las empresas de IA | RSS.com</a></iframe>
+
+**Recomendaciones**:
+- Documental [AlphaGo - The Movie | Full award-winning documentary](https://www.youtube.com/watch?v=WXuK6gekU1Y)
+- Documental "The AI Doc", [trailer](https://www.youtube.com/watch?v=xkPbV3IRe4Y)
+- Libro ["El imperio de la IA: Sam Altman y su carrera por dominar al mundo"](https://www.goodreads.com/book/show/242529991) por Karen Hao
+
 ## Episodio T03E01 - Descompilación y recompilación con IA
 
 En este episodio, Simón y Diego conversan sobre técnicas de descompilación y recompilación con inteligencia artificial, así como sobre la disrupción observada en las industrias de los videojuegos y del software.
 
 <iframe src="https://player.rss.com/esuchai/3353948?theme=light&v=3" width="100%" height="202px" title="Descompilación y recompilación con IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3353948/">Descompilación y recompilación con IA | RSS.com</a></iframe>
+
+**Referencias del episodio**
+
+* Proyecto [ghidra](https://github.com/nationalsecurityagency/ghidra)
+* Proyecto [rea](https://github.com/morluto/rea)
 
 ## Episodio #13 - Aprendizaje No Supervisado
 
@@ -54,7 +58,7 @@ En este episodio [Simón](https://twitter.com/artificialsimon) y [Diego](https:/
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1261584211&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/escuchai-escuchai" title="escuchAI" target="_blank" style="color: #cccccc; text-decoration: none;">escuchAI</a> · <a href="https://soundcloud.com/escuchai-escuchai/aprendizaje-no-supervisado-episodio-13" title="Aprendizaje No Supervisado - Episodio 13" target="_blank" style="color: #cccccc; text-decoration: none;">Aprendizaje No Supervisado - Episodio 13</a></div>
 
-### Recomendaciones y recursos mencionados en el episodio
+**Recomendaciones y recursos mencionados en el episodio**
 * Comic [Tenemos que Hablar, IA. Un ensayo en cómic sobre la Inteligencia Artificial](https://weneedtotalkai.files.wordpress.com/2020/06/wntt-espac3b1ol_cc.pdf)
 * Libro [Analítica Textual: Una Introducción a la Ciencia y Aplicaciones del Análisis de Información no Estructurada](https://www.goodreads.com/en/book/show/54478182-anal-tica-textual)
 * Sitio web [Spurious Correlations](https://tylervigen.com/spurious-correlations) donde se pueden ver distintas correlaciones sin sentido.
@@ -66,7 +70,7 @@ En este episodio especial [Simón](https://twitter.com/artificialsimon) y [Diego
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/935939656&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/escuchai-escuchai" title="escuchAI" target="_blank" style="color: #cccccc; text-decoration: none;">escuchAI</a> · <a href="https://soundcloud.com/escuchai-escuchai/etica-en-el-uso-de-inteligencia-artificial-episodio-12" title="Ética en el uso de Inteligencia Artificial - Episodio 12" target="_blank" style="color: #cccccc; text-decoration: none;">Ética en el uso de Inteligencia Artificial - Episodio 12</a></div>
 
-### Recomendaciones y recursos mencionados en el episodio
+**Recomendaciones y recursos mencionados en el episodio**
 * [Repositorio de recomendaciones éticas](https://inventory.algorithmwatch.org)
 * [Curso AI para todos](https://es.coursera.org/learn/ai-for-everyone-es)
 * Libro [Armas de Destrucción Matemática](https://www.goodreads.com/book/show/38338491-armas-de-destrucci-n-matem-tica) de [Cathy O'Neil](https://twitter.com/mathbabedotorg)
@@ -100,7 +104,7 @@ Conversamos sobre variados e interesantes temas como la evolución de la Ciencia
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/792096874%3Fsecret_token%3Ds-6I3pLGT5qLo&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones y recursos mencionados en el episodio
+**Recomendaciones y recursos mencionados en el episodio**
 
 * Sitio Web Personal de Ricardo Baeza-Yates [http://baeza.cl](http://baeza.cl)
 * Artículo sobre [Sesgos en Algoritmos](http://baeza.cl/bias/sesgos-algoritmos.html) por Ricardo Baeza-Yates y Karma Peiró.
@@ -113,7 +117,7 @@ En este episodio [Simón](https://twitter.com/artificialsimon) y [Diego](https:/
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/746994850&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones y recursos mencionados en el episodio
+**Recomendaciones y recursos mencionados en el episodio**
 
 - Cuenta de twitter de [@CataVallejosM](https://twitter.com/CataVallejosM)
 - [Human Cell Atlas](https://www.humancellatlas.org)
@@ -129,7 +133,7 @@ En este episodio [Simón](https://twitter.com/artificialsimon) y [Diego](https:/
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/734601751&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 
 - [Página web `escuchAI`](https://escuchai.github.io/escuchai)
 - Blog/Mailing list de noticias de AI [import AI](https://jack-clark.net/)
@@ -141,7 +145,7 @@ En este episodio [Diego](https://twitter.com/darenasc) y [Simón](https://twitte
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/706137466&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 
 - [Machine Bias](www.propublica.org/article/machine…inal-sentencing)
 - Librería [LIME](https://github.com/marcotcr/lime) 
@@ -155,7 +159,7 @@ En este capítulo [Diego](https://twitter.com/darenasc) y [Simón](https://twitt
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/688135039&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 
 - [Ethically Aligned Design principles](https://standards.ieee.org/content/dam/iee…ther/ead_v2.pdf)
 - [Extension of Asimov’s laws para resolver el problema del trolley](https://papers.ssrn.com/sol3/papers.cfm?a…stract_id=3110582)
@@ -169,7 +173,7 @@ En este capítulo [Diego](https://twitter.com/darenasc) y [Simón](https://twitt
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/662136158&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 - [GTP-2 de OpenAI](https://openai.com/blog/better-language-models/)
 - [Charla de Geoff Hinton](https://youtu.be/re-SRA5UZQw?t=292)
 - [The Book of WHY de Judea Pearl](https://bayes.cs.ucla.edu/WHY/) de Judea Pearl
@@ -181,7 +185,7 @@ En este episodio [Diego](https://twitter.com/darenasc) y [Simón](https://twitte
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/649124909&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 
 - [Google Datasearch](https:// toolbox.google.com/datasetsearch)
 - [Google Public Data Explorer](https://www.google.com/publicdata/)
@@ -194,7 +198,7 @@ En este capítulo [Diego](https://twitter.com/darenasc) y [Simón](https://twitt
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/634776459&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 
 - [El blog técnico de Netflix](https://medium.com/netflix-techblog)
 - [El blog técnico de AI Google](https://ai.googleblog.com)
@@ -208,7 +212,7 @@ En este episodio [Simón](https://twitter.com/artificialsimon) y [Diego](https:/
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/623755683&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 
 - Libro sobre Redes Neuronales - [www.deeplearningbook.org](www.deeplearningbook.org)
 - [Weka](http://www.cs.waikato.ac.nz/ml/weka/downloading.html)
@@ -221,7 +225,7 @@ En este primer episodio [Simón](https://twitter.com/artificialsimon) y [Diego](
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/619521639&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 
-### Recomendaciones
+**Recomendaciones**
 
 - [Video de Tesla](www.youtube.com/watch?v=tlThdr3O5Qo) mencionado en el episodio
 - [Generador de frases de OpenAI](https://openai.com/blog/better-language-models/)
