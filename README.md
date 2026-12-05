@@ -40,6 +40,7 @@ En este episodio, Simón y Diego recorren la historia de las grandes empresas te
 - Documental [AlphaGo - The Movie. Full award-winning documentary](https://www.youtube.com/watch?v=WXuK6gekU1Y)
 - Documental "The AI Doc", [trailer](https://www.youtube.com/watch?v=xkPbV3IRe4Y)
 - Libro ["El imperio de la IA: Sam Altman y su carrera por dominar al mundo"](https://www.goodreads.com/book/show/242529991) por Karen Hao
+- [LatamGTP](https://www.latamgpt.org)
 
 ## Episodio T03E01 - Descompilación y recompilación con IA
 
