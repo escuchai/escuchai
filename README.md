@@ -8,6 +8,7 @@
 
 ## Lista de Episodios <!-- omit in toc -->
 
+- [Episodio T03E03 - Los datos de los LLMs](#episodio-t03e03---los-datos-de-los-llms)
 - [Episodio T03E02 - El origen de las empresas de IA](#episodio-t03e02---el-origen-de-las-empresas-de-ia)
 - [Episodio T03E01 - Descompilación y recompilación con IA](#episodio-t03e01---descompilación-y-recompilación-con-ia)
 - [Episodio #13 - Aprendizaje No Supervisado](#episodio-13---aprendizaje-no-supervisado)
@@ -29,6 +30,18 @@
 Agradecemos a la [Escuela de Computer Science de la Universidad de St Andrews](https://www.cs.st-andrews.ac.uk/#), Escocia, por su apoyo para EscuchAI.
 
 ![](https://blogs.cs.st-andrews.ac.uk/csblog/files/2017/05/logo_uni_cs_mintext_long.png){:height="100px"}
+
+## Episodio T03E03 - Los datos de los LLMs
+
+En este episodio, Simón y Diego conversan sobre cómo las empresas que entrenan grandes modelos de lenguaje han ido obteniendo los datos a lo largo del tiempo para sus modelos, a veces mediante métodos reñidos con la moral.
+
+<iframe src="https://player.rss.com/esuchai/3405668?theme=light&v=3" width="100%" height="202px" title="Los datos de los LLMs" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3405668/">Los datos de los LLMs | RSS.com</a></iframe>
+
+**Mentionados en el episodio**:
+* Paper sobre las leyes de escalabilidad de los modelos de lenguaje https://arxiv.org/abs/2001.08361
+* LatamGPT https://www.latamgpt.org
+* Copuchat https://copuchat.latamgpt.org
+* Noticia sobre Anthropic https://es-us.noticias.yahoo.com/juez-aprueba-acuerdo-1-500-163619431.html
 
 ## Episodio T03E02 - El origen de las empresas de IA
 
