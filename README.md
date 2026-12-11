@@ -1,6 +1,6 @@
 # EscuchAI - Podcast sobre Inteligencia Artificial <!-- omit in toc -->
 
-<iframe src="https://player.rss.com/esuchai?theme=light&v=3" width="100%" height="393px" title="EsuchAI" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai">EsuchAI | RSS.com</a></iframe>
+<iframe src="https://player.rss.com/esuchai-podcast?theme=light&v=3" width="100%" height="393px" title="Los datos de los LLMs" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai-podcast">Los datos de los LLMs | RSS.com</a></iframe>
 
 [![](files/spotify-podcast-badge-blk-grn-660x160.svg)](https://open.spotify.com/show/3TL2aujg5UsRD69tnTbtbj)
 <br>
@@ -35,7 +35,7 @@ Agradecemos a la [Escuela de Computer Science de la Universidad de St Andrews](h
 
 En este episodio, Simón y Diego conversan sobre cómo las empresas que entrenan grandes modelos de lenguaje han ido obteniendo los datos a lo largo del tiempo para sus modelos, a veces mediante métodos reñidos con la moral.
 
-<iframe src="https://player.rss.com/esuchai/3405668?theme=light&v=3" width="100%" height="202px" title="Los datos de los LLMs" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3405668/">Los datos de los LLMs | RSS.com</a></iframe>
+<iframe src="https://player.rss.com/esuchai-podcast/3408161?theme=light&v=3" width="100%" height="202px" title="Los datos de los LLMs" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai-podcast/3408161/">Los datos de los LLMs | RSS.com</a></iframe>
 
 **Mentionados en el episodio**:
 * Paper sobre las leyes de escalabilidad de los modelos de lenguaje https://arxiv.org/abs/2001.08361
@@ -47,7 +47,7 @@ En este episodio, Simón y Diego conversan sobre cómo las empresas que entrenan
 
 En este episodio, Simón y Diego recorren la historia de las grandes empresas tecnológicas que han desarrollado modelos de inteligencia artificial desde 2013 hasta la fecha.
 
-<iframe src="https://player.rss.com/esuchai/3376085?theme=light&v=3" width="100%" height="202px" title="El origen de las empresas de IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3376085/">El origen de las empresas de IA | RSS.com</a></iframe>
+<iframe src="https://player.rss.com/esuchai-podcast/3408155?theme=light&v=3" width="100%" height="202px" title="El origen de las empresas de IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai-podcast/3408155/">El origen de las empresas de IA | RSS.com</a></iframe>
 
 **Recomendaciones**:
 - Documental [AlphaGo - The Movie. Full award-winning documentary](https://www.youtube.com/watch?v=WXuK6gekU1Y)
@@ -59,7 +59,7 @@ En este episodio, Simón y Diego recorren la historia de las grandes empresas te
 
 En este episodio, Simón y Diego conversan sobre técnicas de descompilación y recompilación con inteligencia artificial, así como sobre la disrupción observada en las industrias de los videojuegos y del software.
 
-<iframe src="https://player.rss.com/esuchai/3353948?theme=light&v=3" width="100%" height="202px" title="Descompilación y recompilación con IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai/3353948/">Descompilación y recompilación con IA | RSS.com</a></iframe>
+<iframe src="https://player.rss.com/esuchai-podcast/3408151?theme=light&v=3" width="100%" height="202px" title="Descompilación y recompilación con IA" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/esuchai-podcast/3408151/">Descompilación y recompilación con IA | RSS.com</a></iframe>
 
 **Referencias del episodio**
 
