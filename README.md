@@ -6,7 +6,7 @@
 <br>
 <a href="https://podcasts.apple.com/us/podcast/escuchai/id1542080256?itsct=podcast_box&amp;itscg=30200" style="display: inline-block; overflow: hidden; border-radius: 13px; width: 250px; height: 83px;"><img src="https://tools.applemediaservices.com/api/badges/listen-on-apple-podcasts/badge/en-US?size=250x83&amp;releaseDate=1606325880&h=de57a589758f7e686a368927876873f4" alt="Listen on Apple Podcasts" style="border-radius: 13px; width: 250px; height: 83px;"></a>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=bomVW_D7fT5EBilP&amp;list=PLGT3VS_js2BA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=zpWAHSl3emG10gJP&amp;list=PLGT3VS_js2BA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Lista de Episodios <!-- omit in toc -->
 
