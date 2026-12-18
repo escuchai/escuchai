@@ -10,6 +10,7 @@
 
 ## Lista de Episodios <!-- omit in toc -->
 
+- [Episodio T03E04 - Conversación con Ricardo Segovia - Inteligencia Artificial para el Medioambiente](#episodio-t03e04---conversación-con-ricardo-segovia---inteligencia-artificial-para-el-medioambiente)
 - [Episodio T03E03 - Los datos de los grandes modelos de lenguaje LLM](#episodio-t03e03---los-datos-de-los-grandes-modelos-de-lenguaje-llm)
 - [Episodio T03E02 - El origen de las empresas de inteligencia artificial](#episodio-t03e02---el-origen-de-las-empresas-de-inteligencia-artificial)
 - [Episodio T03E01 - Descompilación y recompilación con inteligencia artificial](#episodio-t03e01---descompilación-y-recompilación-con-inteligencia-artificial)
@@ -27,11 +28,18 @@
 - [Episodio T01E02 - Tipos de Aprendizaje](#episodio-t01e02---tipos-de-aprendizaje)
 - [Episodio T01E01 - Qué es Inteligencia Artificial?](#episodio-t01e01---qué-es-inteligencia-artificial)
 
-## Agradecimientos <!-- omit in toc -->
+## Episodio T03E04 - Conversación con Ricardo Segovia - Inteligencia Artificial para el Medioambiente
 
-Agradecemos a la [Escuela de Computer Science de la Universidad de St Andrews](https://www.cs.st-andrews.ac.uk/#), Escocia, por su apoyo para EscuchAI.
+En este episodio, Simón y Diego conversan con el ecólogo Dr. Ricardo Segovia, del Instituto de Ecología y Biodiversidad de Chile, acerca de la triple crisis ambiental que enfrenta el planeta: la pérdida de biodiversidad, el cambio climático y la contaminación. Sobre los servicios ecosistémicos. Y cómo se puede usar la inteligencia artificial en ecología y conservación del medio ambiente.
 
-![](https://blogs.cs.st-andrews.ac.uk/csblog/files/2017/05/logo_uni_cs_mintext_long.png){:height="100px"}
+<iframe src="https://player.rss.com/escuchai-podcast/3431797?theme=light&v=3" width="100%" height="202px" title="Conversación con Ricardo Segovia - Inteligencia Ar" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen scrolling="no"><a href="https://rss.com/podcasts/escuchai-podcast/3431797/">Conversación con Ricardo Segovia - Inteligencia Ar | RSS.com</a></iframe>
+
+**Mencionado en el episodio**
+* [Instituto de Ecología y Biodiversidad](https://ieb-chile.cl)
+* [hervariodigital.cl](https://www.herbariodigital.cl)
+* [Isaac Lab - Arena](https://github.com/isaac-sim/IsaacLab-Arena)
+* [Lenguaje Mojo](https://mojolang.org)
+* [Atlas of Living de Australia](https://www.ala.org.au)
 
 ## Episodio T03E03 - Los datos de los grandes modelos de lenguaje LLM
 
@@ -250,3 +258,7 @@ En este primer episodio [Simón](https://twitter.com/artificialsimon) y [Diego](
 - Lenguaje de programación [Julia](https://julialang.org/downloads/)
 - Librería [Flux](https://github.com/FluxML/Flux.jl) para redes neuronales en Julia.
 - [El pavo inductivista](https://es.wikipedia.org/wiki/Pavo_inductivista)
+
+## Agradecimientos <!-- omit in toc -->
+
+Agradecemos a la [Escuela de Computer Science de la Universidad de St Andrews](https://www.cs.st-andrews.ac.uk/#), Escocia, por su apoyo para EscuchAI.
